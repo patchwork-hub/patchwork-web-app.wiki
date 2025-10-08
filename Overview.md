@@ -17,6 +17,9 @@ Features include more moderation tools, timeline fine tuning, discover other Pat
 ## Patchwork Channels
 Connect your Channels hosted on your server with the wider social web and bring more people into the conversation. Patchwork introduces mechanisms to connect local Channels with users on other servers, 3rd party apps and beyond. You can also import Channels to your server from the wider network as extra timelines.
 
+## Patchwork Web
+End-users on Patchwork servers are supported with a full suite  for web. These are built with Patchwork in mind, offering the fullest experience - celebrating connections and communities, and dropping addictive algorithms and engagement hunting.
+
 ## Patchwork App
 End-users on Patchwork servers are supported with a full suite of apps for desktop, web, iOS & Android straight out of the box. These are built with Patchwork in mind, offering the fullest experience - celebrating connections and communities, and dropping addictive algorithms and engagement hunting.
 
