@@ -5,7 +5,7 @@
 4. [Hubs](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs)
 4. [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels)
 5. [Apps](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps)
-6. [Web] (https://github.com/patchwork-hub/patchwork_dashboard/wiki/Web)
+6. [Web](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Web)
 7. [channel.org](https://github.com/patchwork-hub/patchwork_dashboard/wiki/channel.org)
 8. [Patchwork Plug-ins](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Patchwork-Plug%E2%80%90ins)
 9. [Is Patchwork for me?](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Is-Patchwork-for-me%3F)
